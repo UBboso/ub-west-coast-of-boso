@@ -1,13 +1,10 @@
-UB – WEST COAST OF BOSO Official Website
+UB — WEST COAST OF BOSO Official Website
 
-Static website files for Cloudflare Workers/Pages.
+Minimal visual update. Keeps the existing design, photos, navigation, bilingual switch, and contact email. Removes descriptive copy and photo captions; retains page titles and the main slogan.
 
-This update:
-- MOTORCYCLES 01 replaced with the newly supplied waterfront motorcycle photo.
-- MOTORCYCLES 02 retained.
-- MOTORCYCLES 03 added with the newly supplied garage photo.
-- Five photos added to the end of GALLERY (14 images total).
-- Existing bilingual switch, contact email, styles and scripts retained.
+MOTORCYCLES labels:
+01 / 1966 FLH
+02 /
+03 /
 
-To publish: upload/replace the contents of this folder at the root of the connected GitHub repository, keeping the assets folder structure. Commit the changes. Cloudflare will deploy the update automatically.
-Entry point: index.html
+Static website files for Cloudflare Workers. Entry point: index.html.
