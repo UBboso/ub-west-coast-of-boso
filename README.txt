@@ -1,6 +1,13 @@
-UB official website update
-- Replaced the second image in the MOTORCYCLES section (02 / DETAILS) with the newly supplied beach-side motorcycle photo.
-- Added the six newly supplied photos to the GALLERY section (the gallery now contains nine images total).
-- Preserved the existing page structure, styles, scripts, bilingual switch, and contact email (ub.boso.2024@gmail.com).
+UB – WEST COAST OF BOSO Official Website
 
-To publish: upload/replace the files in this folder at the root of the connected GitHub repository, keeping the assets folder structure. Commit the changes. Cloudflare Workers/Pages will deploy the updated version after the repository deployment completes.
+Static website files for Cloudflare Workers/Pages.
+
+This update:
+- MOTORCYCLES 01 replaced with the newly supplied waterfront motorcycle photo.
+- MOTORCYCLES 02 retained.
+- MOTORCYCLES 03 added with the newly supplied garage photo.
+- Five photos added to the end of GALLERY (14 images total).
+- Existing bilingual switch, contact email, styles and scripts retained.
+
+To publish: upload/replace the contents of this folder at the root of the connected GitHub repository, keeping the assets folder structure. Commit the changes. Cloudflare will deploy the update automatically.
+Entry point: index.html
